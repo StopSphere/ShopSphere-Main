@@ -160,7 +160,7 @@ Load & concurrency testing performed with **Apache JMeter** to validate the full
 - ✅ No inventory overselling — pessimistic locking holds under load
 - ✅ No negative stock generated
 - ✅ Saga compensation flow (payment failure → stock restore → order cancel) verified end-to-end
-
+![jmeter testing](doc/jmeterresult.png)
 ---
 
 
